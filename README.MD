@@ -6,6 +6,6 @@ drawio failus var atvērt izmantojot http://draw.io vietni vai ar Visual Studio 
 ### 1. Semestris
 1., 2., 3., 4., 5. - Pitona pamati  
 6. - Kontroldarbs  
-7.,8.,9. - Funkcijas  
+7., 8., 9. - Funkcijas  
 10., 11. - Vārdnīcas  
 12. - Kontroldarbs
